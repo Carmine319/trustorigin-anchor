@@ -1,0 +1,6 @@
+data/ledger.log
+data/ledger.json
+data/snapshot.json
+data/anchors/
+keys/private.pem
+node_modules/

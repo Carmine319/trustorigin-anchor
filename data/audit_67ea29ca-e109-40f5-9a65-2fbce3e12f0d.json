@@ -1,0 +1,12 @@
+{
+  "id": "67ea29ca-e109-40f5-9a65-2fbce3e12f0d",
+  "schema_version": "1.0",
+  "timestamp_utc": "2026-02-17T18:11:29.820Z",
+  "parent_hash": null,
+  "ai_system": "GPT-4",
+  "version": "4.9",
+  "vendor": "OpenAI",
+  "declarant_name": "Alice",
+  "role": "CTO",
+  "hash": "ec158197875935ec0b2cba22cb80734acd9a4f6893fa10936aab4b4b7af1220e"
+}
